@@ -1,3 +1,11 @@
+/**
+ * @name readln
+ * @version 1.0.0
+ * @author MahdiDevRoom
+ * @license MIT
+ * @see http://github.com/mahdiDevRoom/readln
+ */
+
 import { stdin, stdout } from 'node:process';
 import { createInterface } from 'node:readline';
 import { EventEmitter } from 'node:events';
